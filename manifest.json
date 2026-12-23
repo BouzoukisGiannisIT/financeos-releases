@@ -5,8 +5,8 @@
     "display": "standalone",
     "background_color": "#245B4F",
     "theme_color": "#245B4F",
-    "description": "Απλή καταγραφή εσόδων και εξόδων. Τα δεδομένα μένουν μόνο στη συσκευή σου.",
-    "orientation": "portrait-primary",
+    "description": "Απλή καταγραφή εσόδων και εξόδων. Τα δεδομένα φυλάσσονται στη συσκευή σου.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
