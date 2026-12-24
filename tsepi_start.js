@@ -20,7 +20,7 @@
         return e.name;
       });
       files.push(document.baseURI, new URL('manifest.json', document.baseURI).href);
-      reg.active.postMessage({ files: files });
+      reg.active.postMessage({ format: 2, files: files });
     }).catch(function () {});
   });
 })();
